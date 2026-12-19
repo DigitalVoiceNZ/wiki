@@ -105,7 +105,7 @@ Test and local service numbers:
 * \*97 – My Voicemail
 
 ### Other services to try:
-* 59530 - AllStar 511780
+* 59530 - AllStar 511780 
 * 69199 - Amateur Radio News Services Playout 
 * 69200 - Digital Voice DMR Worldwide Talkgroup Bridge (TG 90,91,92,333,666)
 * 59801 - IVR Adventure Game
