@@ -1,22 +1,22 @@
 # Our Channels
 
-| Name                                   | DMR   | XLX      | M17       | Allstar | Peanut  | NZSIP |
-| -------------------------------------- | ----- | -------- | --------- | ------- | ------- | ----- |
-| :flag_nz: NZ Calling                   | 530   | XLX299-B | M17-NZD-B | 511780  | XRF299B | 59530 |
-| :flag_nz: NZ Region 1                  | 5301  |          |           |         |         |       |
-| :flag_nz: NZ Region 2                  | 5302  | XLX299-F | M17-NZD-F | 511782  |         | 59532 |
-| :flag_nz: NZ Region 3                  | 5303  |          |           |         |         |       |
-| :flag_nz: NZ Region 4                  | 5304  |          |           | 511784  |         |       |
-| :flag_nz: NZ Region 5                  | 5305  |          |           |         |         |       |
-| :flag_nz: NZ XLX50-D                   | 5306  | XLX50-D  |           |         |         |       |
-| :flag_nz: NZ Branch 11                 | 53011 |          | M17-NZD-G |         |         |       |
-| :flag_nz: NZ Branch 27                 | 53027 |          |           |         |         |       |
-| :flag_nz: NZ Whangarei Club            | 53028 |          |           |         |         |       |
-| :flag_nz: NZ Chit Chat                 | 53029 | XLX299-X | M17-NZD-K |         | XRF299K |       |
-| :flag_nz: NZ Hawkes Bay                | 53067 |          |           |         |         |       |
-| :flag_nz: NZ R.O.A.R (Rotarians)       | 53080 | XLX299-R |           |         | XRF299R |       |
-| :globe_with_meridians: Caribbean TG969 | 53096 | XLX299-G |           |         |         |       |
-| :flag_nz: Waikato AREC                 |       | XLX299-Y |           |         |         |       |
+| Name                                   | DMR   | XLX      | Allstar | Peanut  | NZSIP |
+| -------------------------------------- | ----- | -------- | ------- | ------- | ----- |
+| :flag_nz: NZ Calling                   | 530   | XLX299-B | 511780  | XRF299B | 59530 |
+| :flag_nz: NZ Region 1                  | 5301  |          |         |         |       |
+| :flag_nz: NZ Region 2                  | 5302  | XLX299-F | 511782  |         | 59532 |
+| :flag_nz: NZ Region 3                  | 5303  |          |         |         |       |
+| :flag_nz: NZ Region 4                  | 5304  |          | 511784  |         |       |
+| :flag_nz: NZ Region 5                  | 5305  |          |         |         |       |
+| :flag_nz: NZ XLX50-D                   | 5306  | XLX50-D  |         |         |       |
+| :flag_nz: NZ Branch 11                 | 53011 |          |         |         |       |
+| :flag_nz: NZ Branch 27                 | 53027 |          |         |         |       |
+| :flag_nz: NZ Whangarei Club            | 53028 |          |         |         |       |
+| :flag_nz: NZ Chit Chat                 | 53029 | XLX299-X |         | XRF299K |       |
+| :flag_nz: NZ Hawkes Bay                | 53067 |          |         |         |       |
+| :flag_nz: NZ R.O.A.R (Rotarians)       | 53080 | XLX299-R |         | XRF299R |       |
+| :globe_with_meridians: Caribbean TG969 | 53096 | XLX299-G |         |         |       |
+| :flag_nz: Waikato AREC                 |       | XLX299-Y |         |         |       |
 
 All DMR Talkgroups listed above are available on both our ***Digital Voice Downunder DMR*** network and on FreeDMR.
 
