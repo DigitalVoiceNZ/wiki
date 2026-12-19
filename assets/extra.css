@@ -1,0 +1,33 @@
+
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+      padding: 8px 8px;
+      width: auto;
+      min-width: 5em;
+}
+.md-typeset table:not([class]) td:first-child {
+     white-space: nowrap;
+     min-width: 10em;
+}
+
+.md-nav__link[href^="http://"]::after,
+.md-nav__link[href^="https://"]::after {
+     content: "";
+     display: inline-block;
+     flex-shrink: 0;
+     width: 1em;
+     height: 1em;
+     margin-top: 0.15em;
+     background-color: currentcolor;
+     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z'/%3E%3C/svg%3E");
+     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z'/%3E%3C/svg%3E");
+     -webkit-mask-size: contain;
+     mask-size: contain;
+     -webkit-mask-repeat: no-repeat;
+     mask-repeat: no-repeat;
+     -webkit-mask-position: center;
+     mask-position: center;
+     opacity: 0.7;
+}
+
+
