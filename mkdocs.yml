@@ -28,6 +28,7 @@ nav:
     - Welcome: index.md
     - Connect: connect.md
     - Channels: channels.md
+    - Repeater Map: https://www.google.com/maps/d/u/0/viewer?mid=1GE9SaceoCo0GxL3oLitjSUNWVmxeYAkv&ll=-41.547350743691304%2C171.4352629&z=6
     - Contributing: resources/contributing.md
   - NZSIP: 
     - About: nzsip/index.md
